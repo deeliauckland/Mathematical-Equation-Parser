@@ -1,4 +1,4 @@
-# Mathematical Equation Parser (React + Vite)
+# Mathematical Equation Parser (React + Vite) test
 
 This is a lightweight web application built with **React** and **Vite**, designed to parse and evaluate mathematical expressions. It supports arithmetic operations and comparison logic (e.g., `=`, `!=`), with proper operator precedence and error handling.
 The parser is implemented using **Nearley.js** and **Moo lexer**, and the UI is structured with modern React component patterns, without using Redux or other global state libraries.
